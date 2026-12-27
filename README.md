@@ -1,4 +1,4 @@
-# 📊 Parking Review Sentiment Analysis & Data Visualization
+# <img src="docs/branding/project-icon.png" width="44" alt=""> Parking Review Sentiment Analysis & Data Visualization
 
 A **data analysis project** that loads a dataset of parking reviews, performs **sentiment analysis with TextBlob**, and generates **data visualizations** to understand community feedback.
 
